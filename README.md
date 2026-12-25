@@ -25,3 +25,7 @@ By default the app is signed for local use, so other Macs show a Gatekeeper warn
     dist/Portolan.app/Contents/Helpers/portolan-cli 192.168.1.0/24 -p quick
 
 Only scan networks you own or have permission to test.
+
+## License
+
+[MIT](LICENSE)
